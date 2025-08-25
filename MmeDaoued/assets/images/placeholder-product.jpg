@@ -1,0 +1,8 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="400" fill="#F9F5F0"/>
+  <rect x="50" y="50" width="300" height="300" fill="#D22A9B" opacity="0.1"/>
+  <circle cx="200" cy="150" r="40" fill="#D22A9B" opacity="0.3"/>
+  <rect x="160" y="200" width="80" height="60" rx="10" fill="#4CAF50" opacity="0.3"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#4B2E2B">Mme Daoued</text>
+  <text x="200" y="300" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" fill="#666">Pâtisserie</text>
+</svg>
